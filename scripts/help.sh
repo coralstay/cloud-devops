@@ -1,21 +1,14 @@
 #!/usr/bin/env bash
-# ---
-# title: help
-# description: 실습 실행·테스트·역추적·스니펫 도구의 사용법 치트시트를 출력하는 스크립트
-# authors: [coralstay]
-# license: AGPL-3.0-only
-# status: draft
-# created_date: '2026-11-06'
-# updated_date: '2026-11-06'
-# ---
+# 프로젝트 실습 실행·테스트·초기화·역추적·스니펫 도구 치트시트
 set -euo pipefail
 cat << 'EOF'
 ======================================================================
  🛠️  실습(Kata) 빠른 명령어 치트시트
 ======================================================================
-1. 빠른 실행       : ./scripts/run.sh practice/<트랙_또는_분류>/<도서_슬러그>/<장>/<절>
-2. 단위 테스트     : ./scripts/test.sh practice/<트랙_또는_분류>/<도서_슬러그>/<장>/<절>
-3. 원문 위치 추적  : ./scripts/locate.sh <키워드_또는_--tree>
-4. 스니펫 검색     : ./scripts/snippets.sh [키워드]
+1. 빠른 실행       : ./scripts/run.sh practice/<도서명>/<장>/<절>
+2. 단위 테스트     : ./scripts/test.sh practice/<도서명>/<장>/<절>
+3. 초기 상태 복원  : ./scripts/reset.sh practice/<도서명>/<장>/<절>
+4. 원문 위치 추적  : ./scripts/locate.sh <키워드_또는_--tree>
+5. 스니펫 검색     : ./scripts/snippets.sh [키워드|--status|--verify <심볼>|--export|--export-blog]
 ======================================================================
 EOF
